@@ -1,0 +1,40 @@
+# Ops Console: dark, dense, one accent colour.
+[theme]
+base = "dark"
+primaryColor = "#6366f1"
+linkColor = "#a5b4fc"
+backgroundColor = "#09090b"
+secondaryBackgroundColor = "#131316"
+textColor = "#fafafa"
+borderColor = "#27272a"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+headingFontSizes = ["26px", "20px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "26px"
+paddingTop = "2.5rem"
+paddingBottom = "3rem"
+greenColor = "#10b981"
+yellowColor = "#f59e0b"
+orangeColor = "#f59e0b"
+redColor = "#ef4444"
+chartCategoricalColors = ["#6366f1", "#94a3b8", "#0ea5e9", "#10b981", "#f59e0b", "#ec4899"]
+dataframeHeaderBackgroundColor = "#18181b"
+
+[theme.sidebar]
+backgroundColor = "#0c0c0f"
+secondaryBackgroundColor = "#18181b"
+
+[server]
+port = 8502
+runOnSave = false
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

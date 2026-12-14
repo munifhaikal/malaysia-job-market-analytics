@@ -1,0 +1,4653 @@
+{
+  "captured_at": "2026-11-30T13:02:30.837518",
+  "target_staging_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "global_totals": {
+    "analytics_jobs": 35,
+    "skills_rows": 688,
+    "skills_distinct": 339,
+    "education_rows": 91,
+    "experience_rows": 26,
+    "certifications_rows": 7,
+    "model_scans_rows": 10
+  },
+  "target_29_totals": {
+    "jobs": 29,
+    "skills_rows": 597,
+    "skills_distinct": 303,
+    "education_rows": 72,
+    "experience_rows": 22,
+    "certifications_rows": 7
+  },
+  "jobs": [
+    {
+      "id": 1,
+      "staging_id": 1,
+      "job_title": "Finance Data Analyst (MNC - Hybrid)",
+      "employer_name": "Michael Page",
+      "job_function": "Business Intelligence Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "Remote",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": 12000.0,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Accounting",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Artificial Intelligence",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Budgeting",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Intelligence",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Recommendations",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Critical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Storytelling",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "DAX",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Finance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Financial Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Financial Planning and Analysis",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Financial Statements",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Forecasting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "KPI Alignment",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Robotic Process Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Self-Service Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Stakeholder Collaboration",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Star Schema",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Variance Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Finance",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Accounting",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Analytics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 2,
+      "staging_id": 2,
+      "job_title": "Senior Data Analyst \u2014 Insights, Dashboards",
+      "employer_name": "TGV Cinemas Sdn Bhd",
+      "job_function": "Data Analyst",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Interpretation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": 5,
+        "max_years": 8,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 3,
+      "staging_id": 3,
+      "job_title": "Data Analyst - Mandarin Speaker Needed",
+      "employer_name": "OrgScale Recruitment Sdn Bhd",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "A/B Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Ad Hoc Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Amplitude",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Business Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Cohort Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Funnel Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Google Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "KPI Monitoring",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Large-Scale Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Looker",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Mandarin",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Mixpanel",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Retention Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "User Segmentation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": 3,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 4,
+      "staging_id": 4,
+      "job_title": "Senior Marketing and Experimentation Data Analyst",
+      "employer_name": "Foodpanda",
+      "job_function": "Data Analyst",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "A/B Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Agentic Workflows",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Anomaly Detection",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Artificial Intelligence",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "BigQuery",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Causal Inference",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Products",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "dbt",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Descriptive Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Geo Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Independent Work",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Influencing",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Leadership",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "LLMs",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Looker",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Marketing Analytics",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Marketing Spend Optimization",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Mentoring",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Prioritization",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Prompt Engineering",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "ROI Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Modelling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Strategic Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Analytics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Economics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 7,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 5,
+      "staging_id": 5,
+      "job_title": "Scheduling Data Analyst",
+      "employer_name": "Ghee Hiang Manufacturing Co. Sdn. Bhd.",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Simpang Ampat",
+      "job_state": "Penang",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Critical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Cross-Functional Collaboration",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Project Prioritization",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Scheduling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Scheduling Software",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Modelling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Time Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Trend Identification",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 6,
+      "staging_id": 6,
+      "job_title": "Data Analyst Executive (R&D - Analytic & Improvement)",
+      "employer_name": "MR. D.I.Y. Trading Sdn. Bhd. (M)",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Seri Kembangan",
+      "job_state": "Selangor",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "AI-Assisted Tools",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Allocation",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Artificial Intelligence",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Intelligence Tools",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Critical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Database",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Cleansing",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Reconciliation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Transformation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Validation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Inventory",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Logical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Looker Studio",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pandas",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Parquet",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Proactiveness",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Replenishment",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Retail",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Simulation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Analytics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business Analytics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Economics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": true
+      },
+      "certifications": []
+    },
+    {
+      "id": 7,
+      "staging_id": 7,
+      "job_title": "Senior Data Systems Analyst - DW, ETL & Big Data",
+      "employer_name": "Luxoft",
+      "job_function": "Data Engineer",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Apache Hadoop",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "AS/400",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Big Data",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Intelligence",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Integration",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Marts",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Warehousing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "ETL",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "GDW",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "IBM Db2",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Informatica BDM",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Informatica IDL",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Informatica IDQ",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Oracle SQL",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teradata",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 8,
+      "staging_id": 9,
+      "job_title": "Oliver Wyman - Senior Data Analyst / Data Analyst - Malaysia",
+      "employer_name": "Oliver Wyman Group",
+      "job_function": "Data Scientist",
+      "seniority_level": "Senior",
+      "work_arrangement": "Hybrid",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Advanced Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Curiosity",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data-Driven Mindset",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Financial Services",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Generative AI",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Loss Modeling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Natural Language Processing",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Numerical Skills",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Predictive Modeling",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Probability of Default Modeling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Promotional Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "R",
+          "skill_category": "Programming Language",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Resilience",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Risk Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Supply Chain Risk Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Natural Sciences",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 9,
+      "staging_id": 11,
+      "job_title": "Senior Data Analyst: Forecasting, Optimization",
+      "employer_name": "MR DIY Malaysia",
+      "job_function": "Data Scientist",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": "Seri Kembangan",
+      "job_state": "Selangor",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Inventory Allocation",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Simulation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Time Series Forecasting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 10,
+      "staging_id": 12,
+      "job_title": "SQL Server Data Analyst | ETL, SSIS & BI Focus",
+      "employer_name": "Scicom MSC Berhad",
+      "job_function": "Data Engineer",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Business Intelligence",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Warehousing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "ETL",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Mandarin",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Microsoft SQL Server",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "SSIS",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Troubleshooting",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": 3,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 11,
+      "staging_id": 13,
+      "job_title": "Senior Data Analytics Specialist",
+      "employer_name": "Robert Walters",
+      "job_function": "Data Analyst",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Banking",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Intelligence",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Financial Services",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Knowledge Sharing",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Predictive Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Modelling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Economics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Quantitative Discipline",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 7,
+        "max_years": 10,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 12,
+      "staging_id": 14,
+      "job_title": "Senior Data Analytics Strategist",
+      "employer_name": "Sun Life Malaysia Assurance Berhad",
+      "job_function": "Data Analyst",
+      "seniority_level": "Senior",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Stakeholder Collaboration",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 13,
+      "staging_id": 15,
+      "job_title": "Data Analyst- Logistics & Supply Chain",
+      "employer_name": "Hilti Careers",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Petaling Jaya",
+      "job_state": "Selangor",
+      "monthly_salary_myr": null,
+      "degree_flexibility": false,
+      "skills": [
+        {
+          "skill_name": "Agile",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Artificial Intelligence",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Big Data",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Database",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power Automate",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Project Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "S/4HANA",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Scrum",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Supply Chain",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Master's",
+          "degree_field": "Business",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Economics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Master's",
+          "degree_field": "Economics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Master's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 5,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 14,
+      "staging_id": 16,
+      "job_title": "Data Analyst Lead (12 months contract) M/F",
+      "employer_name": "CACEIS",
+      "job_function": "Data Analyst",
+      "seniority_level": "Lead",
+      "work_arrangement": "Hybrid",
+      "job_city": "Putrajaya",
+      "job_state": "Putrajaya",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Azure",
+          "skill_category": "Cloud Platform",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Continuous Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Correlation Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Cleansing",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Engineering",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Pipelines",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Validation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Data Warehousing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Domain Understanding",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Hypothesis Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Initiative",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Leadership",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Machine Learning",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Mentoring",
+          "skill_category": "Soft Skill",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Organization",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Ownership",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pivot Tables",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power Query",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Predictive Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Prioritization",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Structuring",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Project Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Relational Databases",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Statistical Modelling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "intermediate"
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Time Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Time Series Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Information Technology",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Finance Analytics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 6,
+        "max_years": 10,
+        "fresh_grad_accepted": false
+      },
+      "certifications": [
+        {
+          "certification_name": "Azure Fundamentals",
+          "requirement_type": "preferred"
+        },
+        {
+          "certification_name": "Azure Data Engineer",
+          "requirement_type": "preferred"
+        },
+        {
+          "certification_name": "Azure Data Scientist",
+          "requirement_type": "preferred"
+        },
+        {
+          "certification_name": "Google Data Analytics",
+          "requirement_type": "preferred"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "staging_id": 17,
+      "job_title": "Data Business Analyst",
+      "employer_name": "Ethereal Digital Sdn Bhd",
+      "job_function": "Other",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Glossary",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Process Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Requirements Documentation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Current-State and Future-State Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Dictionary",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Lineage",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Mapping",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Migration",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Mining",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Stewardship",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Tracing",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Validation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Defect Triage",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Metadata Documentation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Requirements Gathering and Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Requirements Traceability",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Source-to-Target Mapping",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Test Case and Test Script Development",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Test Planning",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "User Acceptance Testing",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Workshop Facilitation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 5,
+        "max_years": 8,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 16,
+      "staging_id": 18,
+      "job_title": "Data Analyst \u2013 Client Intelligence",
+      "employer_name": "Royal Bank of Canada",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Putrajaya",
+      "job_state": "Putrajaya",
+      "monthly_salary_myr": null,
+      "degree_flexibility": false,
+      "skills": [
+        {
+          "skill_name": "Adaptability",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Agile",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Business Systems Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Client Data Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Client Hierarchy Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Complex Joins",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Continuous Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Corporate Actions",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Critical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "CRM",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Customer Service",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Aggregation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Architecture",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Cleansing",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance Frameworks",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Manipulation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Wrangling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Detail-Oriented",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Enterprise Data Warehousing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Excel Formulas",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Financial Engineering",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Financial Statement Analysis",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Innovation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Investigative Skills",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Investment Analysis",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Logical Data Modeling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Master Data Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Metadata Management",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Performance Tuning",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Personal Development",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Personal Initiative",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Physical Data Modeling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pivot Tables",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Query Optimization",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Relational Databases",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Salesforce",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Standard Operating Procedures",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Subqueries",
+          "skill_category": "Database",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Trade Reconciliation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Workflow Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": null,
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 2,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 17,
+      "staging_id": 19,
+      "job_title": "Master Data Analyst \u2013 Fresh Graduates Welcome",
+      "employer_name": "PERSOL",
+      "job_function": "Data Analyst",
+      "seniority_level": "Junior",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Automation Tools",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Continuous Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Security",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Validation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "ERP Systems",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel Macros",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Fraud Prevention",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "JD Edwards",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "KPI Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Master Data Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Multitasking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Organizational Skills",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Process Documentation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Process Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Project Management",
+          "skill_category": "Methodology",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Salesforce",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SAP",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business Management",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Finance",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business Information Systems",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Analytics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": true
+      },
+      "certifications": []
+    },
+    {
+      "id": 18,
+      "staging_id": 20,
+      "job_title": "Remote Lead Data Analytics",
+      "employer_name": "Jobgether",
+      "job_function": "Data Analyst",
+      "seniority_level": "Lead",
+      "work_arrangement": "Remote",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": null,
+      "degree_flexibility": false,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Excel Automation",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "PowerPoint",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Target Achievement",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 5,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 19,
+      "staging_id": 21,
+      "job_title": "Intern - Data Scientist (Analytics) - Mobility",
+      "employer_name": "Grab Malaysia",
+      "job_function": "Data Scientist",
+      "seniority_level": "Intern",
+      "work_arrangement": "On-site",
+      "job_city": "Petaling Jaya",
+      "job_state": "Selangor",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "A/B Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Business Metrics",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Pipelines",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Science Modeling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Storytelling",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Experiment Design",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Hypothesis Development",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pattern Recognition",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "beginner"
+        },
+        {
+          "skill_name": "R",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "beginner"
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Requirements Gathering",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "beginner"
+        },
+        {
+          "skill_name": "Stakeholder Collaboration",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Analytics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Statistics",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Mathematics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 20,
+      "staging_id": 22,
+      "job_title": "Data Scientist",
+      "employer_name": "AirAsia X",
+      "job_function": "Data Scientist",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Puchong",
+      "job_state": "Selangor",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Cloud Computing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Querying",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Exploratory Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Hypothesis Testing",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Model Deployment",
+          "skill_category": "DevOps & MLOps",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Optimization Modeling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pipeline Automation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Predictive Modeling",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Modelling",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 21,
+      "staging_id": 23,
+      "job_title": "Data Analyst (Based in Vietnam)",
+      "employer_name": "Publicis Groupe Malaysia",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": null,
+      "degree_flexibility": false,
+      "skills": [
+        {
+          "skill_name": "Adaptability",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Boolean Querying",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Curiosity",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Digital Marketing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Independence",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Instagram",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Keyword Taxonomy",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Marketing Measurement",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Meltwater",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Meta",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Primary Research",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Prioritization",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pulsar",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root-Cause Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Scripting",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Secondary Research",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Snapchat",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Social Listening",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Social Media",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Social Media Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Sprinklr",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Talkwalker",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "TikTok",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Time Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Vietnamese",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": null,
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 1,
+        "max_years": 3,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 22,
+      "staging_id": 24,
+      "job_title": "Data Analyst, Operations",
+      "employer_name": "AEON Bank",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Adaptability",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Anti-Money Laundering (AML)",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Banking Operations",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Collections",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Customer Engagement",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Dashboarding",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Anomaly Detection",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Storytelling",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Visualisation",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Descriptive Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Documentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "e-KYC",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Fraud Detection",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Independent Working",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Prescriptive Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Problem Solving",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Statistical Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Tableau",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Transaction Processing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": 3,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 23,
+      "staging_id": 25,
+      "job_title": "Data Analyst Remote | Full Time  Or Part Time | No Experience Required",
+      "employer_name": "Coating Concepts",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": null,
+      "job_state": null,
+      "monthly_salary_myr": null,
+      "degree_flexibility": false,
+      "skills": [
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Database Management",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Database Troubleshooting",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Integrity",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Normalization",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality Assurance",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Reporting",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Security",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Master Data Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Metadata Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Report Development",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Requirements Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Risk Assessment",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Software Evaluation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "User Management",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Computer Science",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 24,
+      "staging_id": 26,
+      "job_title": "Trainee Data Analyst (Career Accelerator with Employment Guarantee)",
+      "employer_name": "Nuyew Tech Academy",
+      "job_function": "Data Analyst",
+      "seniority_level": "Intern",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Accuracy",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Artificial Intelligence",
+          "skill_category": "ML/AI Technique",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Continuous Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Analysis",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Database",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Independent Work",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Python",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Willingness to Learn",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": true
+      },
+      "certifications": [
+        {
+          "certification_name": "CompTIA Data+",
+          "requirement_type": "preferred"
+        },
+        {
+          "certification_name": "Microsoft Power BI Associate",
+          "requirement_type": "preferred"
+        },
+        {
+          "certification_name": "Microsoft Excel Expert",
+          "requirement_type": "preferred"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "staging_id": 27,
+      "job_title": "Data Analytics",
+      "employer_name": "Randstad Malaysia",
+      "job_function": "Data Engineer",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": 17000.0,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "Azure Synapse",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Cloud Data Platforms",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Architecture",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Databricks",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Governance",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Quality",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Warehousing",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "ELT",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "ETL",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Microsoft Fabric",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Pipeline Management",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Presentation",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Snowflake",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Stakeholder Management",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Team Leadership",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [],
+      "experience": {
+        "min_years": null,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 26,
+      "staging_id": 28,
+      "job_title": "Product Data Analyst (Contract)",
+      "employer_name": "Steelcase",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Access",
+          "skill_category": "Database",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Adaptability",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Attention to Detail",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Confidentiality",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Continuous Improvement",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Integrity",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Migration",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Security",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Data Validation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Mass Loading Tools",
+          "skill_category": "Data Engineering Tool",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Resilience",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Resourcefulness",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Root Cause Analysis",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SAP",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SAP Variant Configuration",
+          "skill_category": "Domain Knowledge",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Teamwork",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Technical Documentation",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Management",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Management Information Systems",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Information Systems",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Supply Chain",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Engineering",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 1,
+        "max_years": 2,
+        "fresh_grad_accepted": true
+      },
+      "certifications": []
+    },
+    {
+      "id": 27,
+      "staging_id": 29,
+      "job_title": "Data Analyst for Operations",
+      "employer_name": "Lotus's Malaysia",
+      "job_function": "Business Intelligence Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Analytical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Azure",
+          "skill_category": "Cloud Platform",
+          "requirement_type": "preferred",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Critical Thinking",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Modelling",
+          "skill_category": "Methodology",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "DAX",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Excel",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power Apps",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power BI",
+          "skill_category": "BI & Visualisation Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Power Query",
+          "skill_category": "Software & Productivity Tool",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Data Science",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Information Technology",
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": "Business Analytics",
+          "requirement_type": "required"
+        }
+      ],
+      "experience": null,
+      "certifications": []
+    },
+    {
+      "id": 28,
+      "staging_id": 30,
+      "job_title": "Data Science Analyst \u2014 Predictive Analytics",
+      "employer_name": "AIA Malaysia",
+      "job_function": "Data Scientist",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": null,
+      "skills": [
+        {
+          "skill_name": "R",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "SQL",
+          "skill_category": "Programming Language",
+          "requirement_type": "required",
+          "proficiency_level": null
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": null,
+          "requirement_type": "required"
+        },
+        {
+          "degree_level": "Master's",
+          "degree_field": null,
+          "requirement_type": "required"
+        }
+      ],
+      "experience": {
+        "min_years": 3,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    },
+    {
+      "id": 29,
+      "staging_id": 31,
+      "job_title": "Growth Strategy Analyst \u2014 Data\u2011Driven, Cross\u2011Functional Impact",
+      "employer_name": "Agoda",
+      "job_function": "Data Analyst",
+      "seniority_level": "Mid",
+      "work_arrangement": "On-site",
+      "job_city": "Kuala Lumpur",
+      "job_state": "Kuala Lumpur",
+      "monthly_salary_myr": null,
+      "degree_flexibility": true,
+      "skills": [
+        {
+          "skill_name": "Communication",
+          "skill_category": "Soft Skill",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        },
+        {
+          "skill_name": "Data Analytics",
+          "skill_category": "Statistics & Analytics",
+          "requirement_type": "required",
+          "proficiency_level": null
+        },
+        {
+          "skill_name": "English",
+          "skill_category": "Spoken Language",
+          "requirement_type": "required",
+          "proficiency_level": "advanced"
+        }
+      ],
+      "education": [
+        {
+          "degree_level": "Bachelor's",
+          "degree_field": null,
+          "requirement_type": "preferred"
+        }
+      ],
+      "experience": {
+        "min_years": 3,
+        "max_years": null,
+        "fresh_grad_accepted": false
+      },
+      "certifications": []
+    }
+  ]
+}

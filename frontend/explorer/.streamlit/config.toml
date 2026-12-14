@@ -1,0 +1,35 @@
+# Market Explorer: light, calm, same accent colour as the Ops Console.
+[theme]
+base = "light"
+primaryColor = "#6366f1"
+linkColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7fb"
+textColor = "#0f172a"
+borderColor = "#e2e8f0"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 15
+headingFontSizes = ["30px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "28px"
+paddingTop = "2.5rem"
+paddingBottom = "3rem"
+chartCategoricalColors = ["#6366f1", "#0ea5e9", "#10b981", "#f59e0b", "#ec4899", "#8b5cf6", "#94a3b8"]
+dataframeHeaderBackgroundColor = "#f1f5f9"
+
+[theme.sidebar]
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#eef2ff"
+
+[server]
+port = 8501
+runOnSave = false
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

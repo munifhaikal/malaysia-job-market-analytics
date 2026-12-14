@@ -1,0 +1,407 @@
+{
+  "generated_at": "2026-11-24T15:04:28.802716+00:00",
+  "selection_mode": "explicit_staging_ids",
+  "total_jobs_compared": 1,
+  "total_scans_compared": 3,
+  "overall_summary_by_config": [
+    {
+      "model_name": "gpt-4.1-mini",
+      "reasoning_effort": "none",
+      "prompt_version": "v2-compact",
+      "runs_count": 1,
+      "avg_input_tokens": 2700.0,
+      "avg_cached_tokens": 0.0,
+      "cache_hit_pct": 0.0,
+      "avg_output_tokens": 620.0,
+      "avg_reasoning_tokens": 0.0,
+      "avg_total_tokens": 3320.0,
+      "avg_latency_ms": 8084.0,
+      "avg_skills": 17.0,
+      "avg_education": 6.0,
+      "avg_certifications": 0.0
+    },
+    {
+      "model_name": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "prompt_version": "v2-compact",
+      "runs_count": 1,
+      "avg_input_tokens": 2698.0,
+      "avg_cached_tokens": 2695.0,
+      "cache_hit_pct": 99.9,
+      "avg_output_tokens": 1665.0,
+      "avg_reasoning_tokens": 261.0,
+      "avg_total_tokens": 4363.0,
+      "avg_latency_ms": 15066.0,
+      "avg_skills": 27.0,
+      "avg_education": 6.0,
+      "avg_certifications": 0.0
+    },
+    {
+      "model_name": "gpt-6-luna",
+      "reasoning_effort": "default",
+      "prompt_version": "v1-verbose",
+      "runs_count": 1,
+      "avg_input_tokens": 3801.0,
+      "avg_cached_tokens": 0.0,
+      "cache_hit_pct": 0.0,
+      "avg_output_tokens": 2624.0,
+      "avg_reasoning_tokens": 969.0,
+      "avg_total_tokens": 6425.0,
+      "avg_latency_ms": 29025.0,
+      "avg_skills": 33.0,
+      "avg_education": 6.0,
+      "avg_certifications": 0.0
+    }
+  ],
+  "jobs_compared": [
+    {
+      "staging_id": 33,
+      "job_id": 30,
+      "job_title": "Senior Data Analyst, Quick Commerce & Partnerships",
+      "employer_name": "Delivery Hero",
+      "job_location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "description_chars": 5468,
+      "baseline_scan_id": 3,
+      "runs": [
+        {
+          "scan_id": 1,
+          "label": "gpt-4.1-mini | none | v2-compact",
+          "is_baseline": false,
+          "model_name": "gpt-4.1-mini",
+          "reasoning_effort": "none",
+          "prompt_version": "v2-compact",
+          "scanned_at": "2026-11-24T09:52:34.630148",
+          "tokens": {
+            "input": 2700,
+            "cached": 0,
+            "cache_hit_pct": 0.0,
+            "output": 620,
+            "reasoning": 0,
+            "visible_output": 620,
+            "total": 3320
+          },
+          "latency_ms": 8084,
+          "savings_vs_baseline": {
+            "input_tokens_diff": -1101,
+            "input_tokens_pct": -29.0,
+            "output_tokens_diff": -2004,
+            "output_tokens_pct": -76.4,
+            "reasoning_tokens_diff": -969,
+            "reasoning_tokens_pct": -100.0,
+            "total_tokens_diff": -3105,
+            "total_tokens_pct": -48.3,
+            "latency_ms_diff": -20941,
+            "latency_ms_pct": -72.1,
+            "speedup_x": 3.59
+          },
+          "extraction_summary": {
+            "job_function": "Data Analyst",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": false,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": "MONTH"
+            },
+            "degree_flexibility": true,
+            "experience": {
+              "max_years": null,
+              "min_years": 5,
+              "fresh_grad_accepted": false
+            },
+            "counts": {
+              "skills": 17,
+              "education": 6,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agentic Solutions",
+              "AI-powered Solutions",
+              "Airflow",
+              "Anomaly Detection",
+              "BigQuery",
+              "Business Acumen",
+              "Communication",
+              "Data Modeling",
+              "dbt",
+              "Looker",
+              "Mentorship",
+              "Presentation Skills",
+              "Prompt Engineering",
+              "Python",
+              "SQL",
+              "Statistical Analysis",
+              "Tableau"
+            ],
+            "education_list": [
+              "Bachelor's - Analytics (required)",
+              "Bachelor's - Computer Science (required)",
+              "Bachelor's - Data Science (required)",
+              "Bachelor's - Economics (required)",
+              "Bachelor's - Mathematics (required)",
+              "Bachelor's - Statistics (required)"
+            ],
+            "certifications_list": []
+          }
+        },
+        {
+          "scan_id": 2,
+          "label": "gpt-6-luna | low | v2-compact",
+          "is_baseline": false,
+          "model_name": "gpt-6-luna",
+          "reasoning_effort": "low",
+          "prompt_version": "v2-compact",
+          "scanned_at": "2026-11-24T09:52:49.385868",
+          "tokens": {
+            "input": 2698,
+            "cached": 2695,
+            "cache_hit_pct": 99.9,
+            "output": 1665,
+            "reasoning": 261,
+            "visible_output": 1404,
+            "total": 4363
+          },
+          "latency_ms": 15066,
+          "savings_vs_baseline": {
+            "input_tokens_diff": -1103,
+            "input_tokens_pct": -29.0,
+            "output_tokens_diff": -959,
+            "output_tokens_pct": -36.5,
+            "reasoning_tokens_diff": -708,
+            "reasoning_tokens_pct": -73.1,
+            "total_tokens_diff": -2062,
+            "total_tokens_pct": -32.1,
+            "latency_ms_diff": -13959,
+            "latency_ms_pct": -48.1,
+            "speedup_x": 1.93
+          },
+          "extraction_summary": {
+            "job_function": "Data Analyst",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": null,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": null
+            },
+            "degree_flexibility": true,
+            "experience": {
+              "max_years": null,
+              "min_years": 5,
+              "fresh_grad_accepted": false
+            },
+            "counts": {
+              "skills": 27,
+              "education": 6,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agentic Workflows",
+              "Anomaly Detection",
+              "Apache Airflow",
+              "BigQuery",
+              "Business Acumen",
+              "Causal Impact Modeling",
+              "Commercial Analytics",
+              "Communication",
+              "Data Modeling",
+              "Data Visualization",
+              "dbt",
+              "Incremental ROI Measurement",
+              "Independent Work",
+              "Large Language Models",
+              "Looker",
+              "Mentoring",
+              "Operations",
+              "Presentation Skills",
+              "Prompt Engineering",
+              "Python",
+              "Quick Commerce",
+              "SQL",
+              "Stakeholder Engagement",
+              "Statistical Analysis",
+              "Supply Chain",
+              "Tableau",
+              "Teamwork"
+            ],
+            "education_list": [
+              "Bachelor's - Analytics (required)",
+              "Bachelor's - Computer Science (required)",
+              "Bachelor's - Data Science (required)",
+              "Bachelor's - Economics (required)",
+              "Bachelor's - Mathematics (required)",
+              "Bachelor's - Statistics (required)"
+            ],
+            "certifications_list": []
+          }
+        },
+        {
+          "scan_id": 3,
+          "label": "gpt-6-luna | default | v1-verbose",
+          "is_baseline": true,
+          "model_name": "gpt-6-luna",
+          "reasoning_effort": "default",
+          "prompt_version": "v1-verbose",
+          "scanned_at": "2026-11-24T14:43:41.337827",
+          "tokens": {
+            "input": 3801,
+            "cached": 0,
+            "cache_hit_pct": 0.0,
+            "output": 2624,
+            "reasoning": 969,
+            "visible_output": 1655,
+            "total": 6425
+          },
+          "latency_ms": 29025,
+          "savings_vs_baseline": {
+            "input_tokens_diff": 0,
+            "input_tokens_pct": 0.0,
+            "output_tokens_diff": 0,
+            "output_tokens_pct": 0.0,
+            "reasoning_tokens_diff": 0,
+            "reasoning_tokens_pct": 0.0,
+            "total_tokens_diff": 0,
+            "total_tokens_pct": 0.0,
+            "latency_ms_diff": 0,
+            "latency_ms_pct": 0.0,
+            "speedup_x": 1.0
+          },
+          "extraction_summary": {
+            "job_function": "Data Analyst",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": null,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": null
+            },
+            "degree_flexibility": true,
+            "experience": {
+              "max_years": null,
+              "min_years": 5,
+              "fresh_grad_accepted": false
+            },
+            "counts": {
+              "skills": 33,
+              "education": 6,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agentic Workflows",
+              "Airflow",
+              "Anomaly Detection",
+              "Artificial Intelligence",
+              "BigQuery",
+              "Business Acumen",
+              "Causal Impact Modeling",
+              "Collaboration",
+              "Commercial Analytics",
+              "Communication",
+              "Dashboarding",
+              "Data Analytics",
+              "Data Modeling",
+              "Data Visualization",
+              "dbt",
+              "Incremental ROI Analysis",
+              "Independent Work",
+              "Large Language Models (LLMs)",
+              "Looker",
+              "Mentoring",
+              "Operations",
+              "Presentation Skills",
+              "Prompt Engineering",
+              "Python",
+              "Quick Commerce",
+              "Retail",
+              "Root Cause Analysis",
+              "SQL",
+              "Stakeholder Engagement",
+              "Statistical Analysis",
+              "Supply Chain",
+              "Tableau",
+              "Teamwork"
+            ],
+            "education_list": [
+              "Bachelor's - Analytics (required)",
+              "Bachelor's - Computer Science (required)",
+              "Bachelor's - Data Science (required)",
+              "Bachelor's - Economics (required)",
+              "Bachelor's - Mathematics (required)",
+              "Bachelor's - Statistics (required)"
+            ],
+            "certifications_list": []
+          }
+        }
+      ],
+      "extraction_agreement": {
+        "job_function_match": true,
+        "location_match": true,
+        "common_skills_count": 13,
+        "common_skills_across_all_runs": [
+          "Anomaly Detection",
+          "BigQuery",
+          "Business Acumen",
+          "Communication",
+          "Data Modeling",
+          "dbt",
+          "Looker",
+          "Presentation Skills",
+          "Prompt Engineering",
+          "Python",
+          "SQL",
+          "Statistical Analysis",
+          "Tableau"
+        ],
+        "unique_skills_by_run": {
+          "scan_1 (gpt-4.1-mini | none | v2-compact)": [
+            "Agentic Solutions",
+            "AI-powered Solutions",
+            "Airflow",
+            "Mentorship"
+          ],
+          "scan_2 (gpt-6-luna | low | v2-compact)": [
+            "Agentic Workflows",
+            "Apache Airflow",
+            "Causal Impact Modeling",
+            "Commercial Analytics",
+            "Data Visualization",
+            "Incremental ROI Measurement",
+            "Independent Work",
+            "Large Language Models",
+            "Mentoring",
+            "Operations",
+            "Quick Commerce",
+            "Stakeholder Engagement",
+            "Supply Chain",
+            "Teamwork"
+          ],
+          "scan_3 (gpt-6-luna | default | v1-verbose)": [
+            "Agentic Workflows",
+            "Airflow",
+            "Artificial Intelligence",
+            "Causal Impact Modeling",
+            "Collaboration",
+            "Commercial Analytics",
+            "Dashboarding",
+            "Data Analytics",
+            "Data Visualization",
+            "Incremental ROI Analysis",
+            "Independent Work",
+            "Large Language Models (LLMs)",
+            "Mentoring",
+            "Operations",
+            "Quick Commerce",
+            "Retail",
+            "Root Cause Analysis",
+            "Stakeholder Engagement",
+            "Supply Chain",
+            "Teamwork"
+          ]
+        }
+      }
+    }
+  ]
+}

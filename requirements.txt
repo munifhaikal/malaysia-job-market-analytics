@@ -4,11 +4,11 @@ numpy
 python-dotenv
 psycopg2-binary
 sqlalchemy
-groq
+openai
+pydantic
 sentence-transformers
 scikit-learn
 xgboost
-tensorflow
 shap
 fastapi
 uvicorn
@@ -19,3 +19,4 @@ seaborn
 rapidfuzz
 nltk
 jupyter
+langfuse

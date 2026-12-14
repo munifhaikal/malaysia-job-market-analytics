@@ -1,0 +1,387 @@
+{
+  "generated_at": "2026-11-25T02:25:27.036585+00:00",
+  "selection_mode": "explicit_staging_ids",
+  "total_jobs_compared": 1,
+  "total_scans_compared": 3,
+  "overall_summary_by_config": [
+    {
+      "model_name": "gpt-4.1-mini",
+      "reasoning_effort": "none",
+      "prompt_version": "v2-compact",
+      "runs_count": 1,
+      "avg_input_tokens": 2691.0,
+      "avg_cached_tokens": 0.0,
+      "cache_hit_pct": 0.0,
+      "avg_output_tokens": 717.0,
+      "avg_reasoning_tokens": 0.0,
+      "avg_total_tokens": 3408.0,
+      "avg_latency_ms": 8602.0,
+      "avg_skills": 23.0,
+      "avg_education": 4.0,
+      "avg_certifications": 0.0
+    },
+    {
+      "model_name": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "prompt_version": "v2-compact",
+      "runs_count": 1,
+      "avg_input_tokens": 2689.0,
+      "avg_cached_tokens": 0.0,
+      "cache_hit_pct": 0.0,
+      "avg_output_tokens": 1471.0,
+      "avg_reasoning_tokens": 307.0,
+      "avg_total_tokens": 4160.0,
+      "avg_latency_ms": 9235.0,
+      "avg_skills": 24.0,
+      "avg_education": 4.0,
+      "avg_certifications": 0.0
+    },
+    {
+      "model_name": "gpt-6-luna",
+      "reasoning_effort": "default",
+      "prompt_version": "v1-verbose",
+      "runs_count": 1,
+      "avg_input_tokens": 3792.0,
+      "avg_cached_tokens": 0.0,
+      "cache_hit_pct": 0.0,
+      "avg_output_tokens": 1995.0,
+      "avg_reasoning_tokens": 669.0,
+      "avg_total_tokens": 5787.0,
+      "avg_latency_ms": 12901.0,
+      "avg_skills": 28.0,
+      "avg_education": 4.0,
+      "avg_certifications": 0.0
+    }
+  ],
+  "jobs_compared": [
+    {
+      "staging_id": 67,
+      "job_id": 32,
+      "job_title": "2027 bp MY Technology- Data & AI summer internship (April Intake) programme",
+      "employer_name": "bp",
+      "job_location": "Malaysia",
+      "description_chars": 5311,
+      "baseline_scan_id": 6,
+      "runs": [
+        {
+          "scan_id": 4,
+          "label": "gpt-4.1-mini | none | v2-compact",
+          "is_baseline": false,
+          "model_name": "gpt-4.1-mini",
+          "reasoning_effort": "none",
+          "prompt_version": "v2-compact",
+          "scanned_at": "2026-11-25T02:24:51.502054",
+          "tokens": {
+            "input": 2691,
+            "cached": 0,
+            "cache_hit_pct": 0.0,
+            "output": 717,
+            "reasoning": 0,
+            "visible_output": 717,
+            "total": 3408
+          },
+          "latency_ms": 8602,
+          "savings_vs_baseline": {
+            "input_tokens_diff": -1101,
+            "input_tokens_pct": -29.0,
+            "output_tokens_diff": -1278,
+            "output_tokens_pct": -64.1,
+            "reasoning_tokens_diff": -669,
+            "reasoning_tokens_pct": -100.0,
+            "total_tokens_diff": -2379,
+            "total_tokens_pct": -41.1,
+            "latency_ms_diff": -4299,
+            "latency_ms_pct": -33.3,
+            "speedup_x": 1.5
+          },
+          "extraction_summary": {
+            "job_function": "Other",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": false,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": null
+            },
+            "degree_flexibility": true,
+            "experience": {
+              "max_years": null,
+              "min_years": 0,
+              "fresh_grad_accepted": true
+            },
+            "counts": {
+              "skills": 23,
+              "education": 4,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agile",
+              "Architecture",
+              "AWS",
+              "Azure",
+              "Bash",
+              "C#",
+              "Communication",
+              "Continuous learning mindset",
+              "Creativity",
+              "Empathy",
+              "Enterprise technology",
+              "Inclusiveness",
+              "JSON",
+              "Kanban",
+              "Manual quality assurance",
+              "Power Platforms",
+              "PowerShell",
+              "Python",
+              "Salesforce",
+              "Scrum",
+              "ServiceNow",
+              "Site reliability engineering",
+              "Software engineering"
+            ],
+            "education_list": [
+              "Bachelor's - Computer Science (preferred)",
+              "Bachelor's - Management Information Systems (preferred)",
+              "Bachelor's - Software Engineering (preferred)",
+              "Bachelor's - STEM (preferred)"
+            ],
+            "certifications_list": []
+          }
+        },
+        {
+          "scan_id": 5,
+          "label": "gpt-6-luna | low | v2-compact",
+          "is_baseline": false,
+          "model_name": "gpt-6-luna",
+          "reasoning_effort": "low",
+          "prompt_version": "v2-compact",
+          "scanned_at": "2026-11-25T02:25:10.941546",
+          "tokens": {
+            "input": 2689,
+            "cached": 0,
+            "cache_hit_pct": 0.0,
+            "output": 1471,
+            "reasoning": 307,
+            "visible_output": 1164,
+            "total": 4160
+          },
+          "latency_ms": 9235,
+          "savings_vs_baseline": {
+            "input_tokens_diff": -1103,
+            "input_tokens_pct": -29.1,
+            "output_tokens_diff": -524,
+            "output_tokens_pct": -26.3,
+            "reasoning_tokens_diff": -362,
+            "reasoning_tokens_pct": -54.1,
+            "total_tokens_diff": -1627,
+            "total_tokens_pct": -28.1,
+            "latency_ms_diff": -3666,
+            "latency_ms_pct": -28.4,
+            "speedup_x": 1.4
+          },
+          "extraction_summary": {
+            "job_function": "Other",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": false,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": null
+            },
+            "degree_flexibility": false,
+            "experience": null,
+            "counts": {
+              "skills": 24,
+              "education": 4,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agile",
+              "Automation",
+              "AWS",
+              "Bash",
+              "C#",
+              "Cloud architecture",
+              "Communication",
+              "Continuous learning",
+              "Creativity",
+              "Curiosity",
+              "Empathy",
+              "Go",
+              "Java",
+              "JSON",
+              "Kanban",
+              "Microsoft Azure",
+              "Power Platform",
+              "PowerShell",
+              "Python",
+              "Salesforce",
+              "Scrum",
+              "ServiceNow",
+              "Teamwork",
+              "TypeScript"
+            ],
+            "education_list": [
+              "Any - Computer Science (preferred)",
+              "Any - Management Information Systems (preferred)",
+              "Any - Software Engineering (preferred)",
+              "Any - STEM (preferred)"
+            ],
+            "certifications_list": []
+          }
+        },
+        {
+          "scan_id": 6,
+          "label": "gpt-6-luna | default | v1-verbose",
+          "is_baseline": true,
+          "model_name": "gpt-6-luna",
+          "reasoning_effort": "default",
+          "prompt_version": "v1-verbose",
+          "scanned_at": "2026-11-25T02:25:24.862018",
+          "tokens": {
+            "input": 3792,
+            "cached": 0,
+            "cache_hit_pct": 0.0,
+            "output": 1995,
+            "reasoning": 669,
+            "visible_output": 1326,
+            "total": 5787
+          },
+          "latency_ms": 12901,
+          "savings_vs_baseline": {
+            "input_tokens_diff": 0,
+            "input_tokens_pct": 0.0,
+            "output_tokens_diff": 0,
+            "output_tokens_pct": 0.0,
+            "reasoning_tokens_diff": 0,
+            "reasoning_tokens_pct": 0.0,
+            "total_tokens_diff": 0,
+            "total_tokens_pct": 0.0,
+            "latency_ms_diff": 0,
+            "latency_ms_pct": 0.0,
+            "speedup_x": 1.0
+          },
+          "extraction_summary": {
+            "job_function": "Other",
+            "job_city": "Kuala Lumpur",
+            "job_state": "Kuala Lumpur",
+            "job_is_remote": false,
+            "salary": {
+              "min": null,
+              "max": null,
+              "period": null
+            },
+            "degree_flexibility": true,
+            "experience": null,
+            "counts": {
+              "skills": 28,
+              "education": 4,
+              "certifications": 0
+            },
+            "skills_list": [
+              "Agile",
+              "Automation",
+              "AWS",
+              "Azure",
+              "Bash",
+              "C#",
+              "Cloud Architecture",
+              "Communication",
+              "Continuous Learning",
+              "Creativity",
+              "Curiosity",
+              "Empathy",
+              "Go",
+              "Inclusivity",
+              "Java",
+              "JSON",
+              "Kanban",
+              "Platform as a Service (PaaS)",
+              "Platform Engineering",
+              "Power Platform",
+              "PowerShell",
+              "Python",
+              "R",
+              "Salesforce",
+              "Scrum",
+              "ServiceNow",
+              "Teamwork",
+              "TypeScript"
+            ],
+            "education_list": [
+              "Any - Computer Science (preferred)",
+              "Any - Management Information Systems (preferred)",
+              "Any - Software Engineering (preferred)",
+              "Any - STEM (preferred)"
+            ],
+            "certifications_list": []
+          }
+        }
+      ],
+      "extraction_agreement": {
+        "job_function_match": true,
+        "location_match": true,
+        "common_skills_count": 14,
+        "common_skills_across_all_runs": [
+          "Agile",
+          "AWS",
+          "Bash",
+          "C#",
+          "Communication",
+          "Creativity",
+          "Empathy",
+          "JSON",
+          "Kanban",
+          "PowerShell",
+          "Python",
+          "Salesforce",
+          "Scrum",
+          "ServiceNow"
+        ],
+        "unique_skills_by_run": {
+          "scan_4 (gpt-4.1-mini | none | v2-compact)": [
+            "Architecture",
+            "Azure",
+            "Continuous learning mindset",
+            "Enterprise technology",
+            "Inclusiveness",
+            "Manual quality assurance",
+            "Power Platforms",
+            "Site reliability engineering",
+            "Software engineering"
+          ],
+          "scan_5 (gpt-6-luna | low | v2-compact)": [
+            "Automation",
+            "Cloud architecture",
+            "Continuous learning",
+            "Curiosity",
+            "Go",
+            "Java",
+            "Microsoft Azure",
+            "Power Platform",
+            "Teamwork",
+            "TypeScript"
+          ],
+          "scan_6 (gpt-6-luna | default | v1-verbose)": [
+            "Automation",
+            "Azure",
+            "Cloud Architecture",
+            "Continuous Learning",
+            "Curiosity",
+            "Go",
+            "Inclusivity",
+            "Java",
+            "Platform as a Service (PaaS)",
+            "Platform Engineering",
+            "Power Platform",
+            "R",
+            "Teamwork",
+            "TypeScript"
+          ]
+        }
+      }
+    }
+  ]
+}

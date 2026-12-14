@@ -1,5 +1,5 @@
 .env
-raw_data/
+data/raw/
 venv/
 __pycache__/
 *.pyc
@@ -7,3 +7,15 @@ __pycache__/
 *.db
 *.sqlite
 *.pkl
+logs/
+
+
+# Claude worktrees and Streamlit secrets
+.claude/
+.streamlit/secrets.toml
+
+# Personal / internal, not for the public repo
+docs/work_documentation.md
+archive/
+backend/benchmarks/api_comparison/staging_32/
+backend/benchmarks/api_comparison/staging_33/
